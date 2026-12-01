@@ -10,12 +10,15 @@ python3 main.py
 
 This writes the complete recipe to `/output/entry.txt`.
 
-## What the entry contains
+## What the entry is
 
-- Exact amounts for the broth boost, protein, vegetables, egg and toppings
-- Timed cooking steps with heat levels
-- Two variations
-- Three tips for a rich, balanced bowl that does not go soggy
+One complete upgrade of a single 100 g pack of instant ramen: exact amounts
+for the broth boost, protein, vegetables, egg and toppings, timed steps with
+heat levels, two variations and three tips for a bowl that stays rich,
+balanced and not soggy. The text is the whole entry; nothing is cooked and
+nothing is bought.
 
-The recipe upgrades one single pack of instant noodles and is written so a
-beginner can cook it from the text alone.
+## Determinism
+
+`main.py` uses no randomness, no clock and no network, so repeated runs
+produce byte-identical output.

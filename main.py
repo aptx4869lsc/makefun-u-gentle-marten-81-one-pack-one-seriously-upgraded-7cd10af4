@@ -11,69 +11,56 @@ OUTPUT = Path("/output/entry.txt")
 
 RECIPE = """One Pack, One Seriously Upgraded Bowl: Miso Butter Corn Egg Bowl
 
-Upgrade one single 100 g pack of instant ramen (about 3 oz, the soup packet
-included) with a miso-butter broth, seared chicken, sweet corn, a jammy egg
-and crisp shallots. Everything is measured for one pack only.
+Upgrade one single 100 g pack of instant ramen (the flavour sachet included).
+Everything here is measured for that one pack, nothing else.
 
-Broth boost (for one pack):
-- 1 tbsp white miso paste (15 g)
-- 1 tbsp unsalted butter (14 g)
+Broth boost
+- 1 tbsp white miso paste (about 18 g)
 - 1 tsp light soy sauce (5 ml)
 - 1 tsp toasted sesame oil (5 ml)
-- 1/2 tsp sugar (2 g)
-- 200 ml hot water plus the soup packet
+- 10 g unsalted butter
+- 300 ml water plus 100 ml hot water from a second small kettle
 
-Protein:
-- 80 g chicken thigh, cut into 1 cm (1/2 in) cubes
-- 1/2 tsp salt and a pinch of white pepper
-- 1 tsp neutral oil for the pan
+Protein
+- 60 g firm tofu, pressed and cut into 1 cm cubes
+- 1 tsp neutral oil (5 ml)
 
-Vegetables:
-- 80 g sweet corn, fresh or frozen (about 1/3 cup)
-- 40 g baby spinach (about 1 packed cup)
-- 1 scallion, sliced thin (about 30 g)
+Vegetables
+- 60 g corn kernels (fresh or frozen, straight from the freezer)
+- 40 g Shanghai bok choy, leaves and stems separated
+- 1 tbsp pickled ginger (10 g), drained
 
-Egg:
-- 1 large egg
+Egg
+- 1 large egg, cold from the fridge
 
-Toppings:
-- 1 tbsp toasted sesame seeds
-- 1 tbsp fried shallots or crispy onion bits
-- 1/2 tsp chili oil (optional)
+Toppings
+- 1 tbsp toasted sesame seeds (6 g)
+- 1 spring onion, sliced thin (15 g)
+- 1 nori sheet, torn into 4 pieces
+- 1 extra pinch of the ramen flavour sachet, saved back
 
-Method (one pack, one bowl):
-1. Heat a small pan over medium-high heat. Add the 1 tsp oil, then the
-   chicken cubes with the 1/2 tsp salt and a pinch of white pepper. Sear
-   4 minutes, turning once halfway, until golden and just cooked through.
-   Set aside on a clean plate.
-2. In the same pan over medium heat, add the corn with 1 tbsp water and cook
-   2 minutes, stirring, until the kernels are hot and lightly browned.
-3. Put the soup packet in a 500 ml bowl. Add the 200 ml hot water, the miso,
-   butter, soy sauce, sesame oil and sugar. Stir until the miso and butter
-   dissolve; do not boil the miso.
-4. Cover the bowl and microwave 2 minutes at high power, or set aside while
-   you finish the egg.
-5. Fry the egg in the pan over medium heat, 2 minutes for a jammy yolk or
-   3 minutes for a set yolk. Slide it over the broth.
-6. Add the noodles, cover and cook 3 minutes (stovetop: 2 minutes in a
-   rolling boil, then off the heat under a lid). Drain any extra water.
-7. Scatter the spinach over the hot noodles, cover 30 seconds, then stir
-   until just wilted. Top with the chicken, corn, scallion, sesame seeds,
-   fried shallots and chili oil.
+Method
+1. Heat the 10 g butter and 1 tsp neutral oil in a medium pot over medium heat until foaming, about 60 seconds.
+2. Add the tofu cubes and fry undisturbed 2 minutes until golden underneath, then turn and fry 1 minute more. Season with a pinch of the sachet. Remove to a plate.
+3. Pour in the 300 ml water and scrape the pot. Add the miso paste and stir until dissolved, 30 seconds; do not boil after this point.
+4. Add the corn and the bok choy stems. Bring to a bare simmer over medium heat, 3 minutes.
+5. Add the noodles and cook 3 minutes, stirring once halfway.
+6. Add the bok choy leaves and the drained pickled ginger; simmer 1 minute.
+7. Turn the heat to low. Stir the soy sauce, sesame oil and the saved pinch of sachet into the broth.
+8. Crack the egg into a small cup, slide it into the centre of the pot, cover and poach 3 minutes: white set, yolk still soft.
+9. Ladle the noodles and broth into a deep bowl, lay the tofu over, spoon the corn and greens around, then the egg.
+10. Scatter sesame seeds, spring onion and nori over the top. Eat at once.
 
-Two variations:
-- Miso butter shrimp bowl: swap the chicken for 100 g peeled shrimp; sear
-  90 seconds per side and add at the end so it stays springy.
-- Smoky miso corn bowl: add 1/2 tsp smoked paprika to the broth and use
-  1/2 tsp chili crisp instead of chili oil for a deeper, warmer bowl.
+Variation 1: Chili Crisp Tofu Bowl
+Swap the miso for 1 tbsp chilli crisp oil (15 g) plus 1 tsp black vinegar (5 ml). Fry the tofu in the chilli crisp itself, keep the egg, and finish with the same sesame and nori.
 
-Three tips:
-- Keep the broth rich but balanced: whisk the miso into the hot water off
-  the heat so it stays smooth, and taste before adding the soy sauce.
-- Keep the noodles from going soggy: cook them just under the packet time,
-  drain well, and stir them into the broth only in the last 30 seconds.
-- Build the bowl in layers: chicken and corn first, noodles next, egg and
-  greens last, so every bite has crisp, soft and jammy in one spoonful.
+Variation 2: Tomato Egg Bowl
+Replace the miso and soy with 1 tbsp tomato paste (15 g) and 1 tsp sugar (4 g). Simmer the paste in the butter for 60 seconds before adding water, add the corn with the noodles, and keep the poached egg.
+
+Tips
+1. Keep the miso off the boil: once it is in, hold the heat at a bare simmer so the broth stays clean and savoury instead of chalky.
+2. Cook the noodles in the broth, not in plain water, so the noodles taste of themselves and the bowl stays rich without extra salt.
+3. Add the corn and greens only in the last 4 minutes and drain the pickled ginger well, so nothing sits in the hot liquid and goes soggy.
 """
 
 
