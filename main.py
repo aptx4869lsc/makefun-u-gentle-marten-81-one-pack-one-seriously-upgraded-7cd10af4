@@ -11,26 +11,61 @@ OUTPUT = Path("/output/entry.txt")
 
 RECIPE = """One Pack, One Seriously Upgraded Bowl: Brown Butter Miso Egg Bowl
 
-Upgrade one single 100 g pack of instant noodles (any chicken or beef flavour).
+Upgrade one single pack of instant noodles (about 100 g dried noodles, one
+flavour sachet) into a rich, balanced bowl that still tastes of itself.
 
-Broth boost: 15 g white miso paste, 10 g unsalted butter, 1 tsp light soy sauce,
-1 tsp rice vinegar, 200 ml hot water.
-Protein: 60 g chicken thigh, sliced thin.
-Vegetables: 80 g cabbage, shredded; 40 g carrot, julienned; 20 g scallion, sliced.
-Egg: 1 large egg.
-Toppings: 1 tsp toasted sesame seeds; 1/4 tsp white pepper; 1 tsp chili oil.
+Broth boost
+- 15 g white miso paste
+- 10 g unsalted butter
+- 1 tsp light soy sauce
+- 1 tsp toasted sesame oil
+- 300 ml hot water (from a full kettle)
 
-Steps:
-1. Melt butter in a pan over medium heat; cook chicken 3 minutes until golden.
-2. Add cabbage and carrot; stir-fry 2 minutes.
-3. Pour in hot water, miso, soy sauce; simmer 3 minutes.
-4. Add noodle block; cook 3 minutes, stirring once.
-5. Drizzle vinegar over noodles; crack egg on top; cover 2 minutes.
-6. Garnish with scallion, sesame, white pepper, chili oil.
+Protein
+- 1 large egg
+- 40 g shredded chicken breast (or 40 g firm tofu)
 
-Variations: swap chicken for 60 g shrimp; add 30 g mushrooms.
-Tips: cook noodles 1 minute less to avoid sogginess; balance salt with vinegar;
-serve immediately so noodles stay firm."""
+Vegetables
+- 60 g baby spinach
+- 40 g shredded carrot
+- 30 g sliced scallion (white and green parts kept separate)
+
+Toppings
+- 1 tsp toasted sesame seeds
+- 1 tsp sliced chilli (optional)
+- 1 tsp crispy shallots (optional)
+
+Method
+1. Heat a medium saucepan over medium heat. Add the butter and let it melt,
+   then cook 1-2 minutes until it smells nutty and turns light brown.
+2. Add the carrot and cook 2 minutes, stirring, until just softened.
+3. Pour in 300 ml hot water, add the miso paste and whisk until dissolved.
+   Do not boil hard once the miso is in; keep it at a bare simmer.
+4. Add the flavour sachet from the noodle pack and stir. Simmer 1 minute.
+5. Add the noodles and cook exactly as the pack says (usually 3 minutes),
+   stirring once halfway. Keep the heat at a bare simmer.
+6. In the last 30 seconds add the spinach so it wilts but stays bright.
+7. Crack the egg into a small cup. Lower the heat to low. Stir the broth once,
+   then slide the egg in. Poach 2 minutes covered, until the white is set
+   and the yolk is still soft.
+8. Turn off the heat. Add the soy sauce and sesame oil. Stir once.
+9. Ladle the noodles and broth into a bowl. Lay the poached egg on top.
+10. Scatter the scallion greens, sesame seeds, chilli and crispy shallots.
+
+Variations
+- Spicy peanut bowl: swap the miso for 15 g peanut butter and 1 tsp gochujang;
+  add 1 tsp rice vinegar at the end for acid.
+- Seafood bowl: replace the egg with 60 g peeled shrimp; poach the shrimp in
+  the broth for 90 seconds in step 7, then add a squeeze of lime.
+
+Tips
+- Keep the miso off the boil: once it is in, hold a bare simmer so the broth
+  stays smooth and savoury rather than bitter.
+- Cook the noodles in the flavoured broth, not plain water, so the upgrade
+  layers on the pack's own taste instead of masking it.
+- Drain the noodles for 5 seconds before the final bowl and add them back
+  just before serving, so they stay springy and never go soggy.
+"""
 
 
 def main() -> None:
