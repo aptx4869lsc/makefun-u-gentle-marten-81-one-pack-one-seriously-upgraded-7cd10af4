@@ -11,31 +11,28 @@ OUTPUT = Path("/output/entry.txt")
 
 RECIPE = """One Pack, One Seriously Upgraded Bowl: Brown Butter Miso Egg Bowl
 
-Base: one 100 g pack of plain or chicken instant noodles, any supermarket brand.
+Upgrade one 85 g pack of plain instant ramen noodles (the flavour sachet kept aside).
 
-Broth boost: 1 tbsp white miso paste, 1 tsp light soy sauce, 1 tsp toasted sesame oil, 1 tsp honey, 200 ml hot water plus the noodle flavour packet.
-Protein: 100 g minced pork or 2 thin chicken cutlets.
-Vegetables: 100 g shredded napa cabbage, 50 g fresh bean sprouts, 1 scallion.
-Egg: 1 egg, 1 tsp rice vinegar.
-Toppings: 1 tbsp crispy shallots, 1 tsp black sesame seeds, 1 tsp chilli crisp.
+Broth boost: 15 g white miso paste, 10 g butter, 1 tbsp light soy sauce,
+1 tsp toasted sesame oil, 150 ml hot water from the kettle.
+Protein: 60 g chicken thigh, cut small.
+Vegetables: 80 g cabbage, 40 g carrot, 20 g scallion.
+Egg: 1 egg.
+Toppings: 1 tbsp toasted sesame seeds, 1 sliced scallion.
 
-Cook:
-1. Heat 1 tsp neutral oil in a small pan over medium heat. Add the minced pork with a pinch of salt; stir 3 minutes until just browned. Set aside.
-2. Pour 200 ml hot water into the bowl. Add the miso, soy sauce, sesame oil and honey; whisk until smooth. Add the flavour packet.
-3. Add the cabbage and bean sprouts. Microwave or cover and cook 2 minutes on high until just wilted.
-4. Add the noodles. Cook 3 minutes, stirring once, until tender but firm.
-5. Stir the egg into the broth in a thin stream while stirring the noodles; cook 30 seconds until softly set.
-6. Top with the pork, scallion, crispy shallots, sesame seeds and chilli crisp.
+1. Melt the butter in the pot over medium heat until it smells nutty, 2 minutes.
+2. Add the chicken; cook 4 minutes, stirring, until pale and firm.
+3. Add the cabbage and carrot; cook 3 minutes, stirring often.
+4. Pour in 400 ml hot water and the broth boost; whisk the miso smooth first.
+5. Add the noodles; cook 3 minutes over medium heat, stirring once.
+6. Lower the heat; crack in the egg; cook 2 minutes for a soft set.
+7. Turn off; rest 1 minute; scatter sesame and scallion.
 
-Variations:
-- Swap the pork for 100 g peeled shrimp; cook 2 minutes.
-- Add 1 tbsp tahini to the broth for a nutty, creamy bowl.
+Variation 1: swap the chicken for 60 g firm tofu and add 1 tsp gochujang.
+Variation 2: add 1 tsp white pepper and 40 g baby spinach at step 5.
 
-Tips:
-- Whisk the miso into the broth before the noodles so it never clumps.
-- Keep the egg stirred in at the end so the noodles stay springy, not soggy.
-- Add the vegetables only for the last 2 minutes so they stay crisp and bright.
-"""
+Tips: keep the heat medium so the miso never boils; salt the broth at the end;
+serve at once so the noodles stay springy, not soggy."""
 
 
 def main() -> None:
