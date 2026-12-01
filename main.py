@@ -11,67 +11,59 @@ OUTPUT = Path("/output/entry.txt")
 
 RECIPE = """One Pack, One Seriously Upgraded Bowl: Miso Butter Corn Egg Bowl
 
-Upgrade one 100 g pack of plain instant ramen noodles (the kind with the
-flavour sachet still sealed).  Everything below is measured for that one
-pack and a 600 ml steel pot.
+Upgrade one single 100 g pack of instant ramen (about 110 g dry noodles) with
+a clear broth, a soft egg, sweet corn, savoury pork and a buttery finish.
 
-Broth boost
-- 1 tbsp white miso paste (15 g), whisked smooth
-- 1 tbsp light soy sauce (15 ml)
+Broth boost (for one pack):
+- 1 tbsp white miso paste (about 15 g)
+- 1 tsp light soy sauce (5 ml)
 - 1 tsp toasted sesame oil (5 ml)
-- 1 tsp rice vinegar (5 ml)
+- 10 g unsalted butter, cut small
 - 1/2 tsp sugar (2 g)
-- 1/4 tsp white pepper (1 g)
-- 1 tbsp butter (14 g), cut in two
+- 1/4 tsp white pepper (0.5 g)
 
-Protein
-- 1 egg (50 g)
-- 60 g firm tofu, patted dry and cut in 1 cm cubes
+Protein:
+- 60 g thin pork slices (or chicken thigh strips)
+- 1/2 tsp soy sauce (2.5 ml)
+- 1/4 tsp cornstarch (1 g)
+- 1/2 tsp neutral oil (2.5 ml)
 
-Vegetables
-- 1/2 sweetcorn (75 g), kernels cut off the cob
-- 1/4 red bell pepper (50 g), cut in 5 mm strips
-- 2 spring onions (40 g), whites and greens kept apart
+Vegetables:
+- 80 g corn kernels (fresh or frozen)
+- 60 g napa cabbage, cut into 2 cm pieces
+- 1 small garlic clove, finely chopped
+- 1 tbsp water (15 ml)
 
-Toppings
-- 1/2 tsp toasted sesame seeds (2 g)
-- 1/4 tsp nori strips (1 g)
-- 1 tsp chilli oil (5 ml), optional
+Egg:
+- 1 large egg
+- 1 tsp water (5 ml)
 
-Method
-1. Whisk the miso, soy sauce, sesame oil, vinegar, sugar and white pepper
-   in a small bowl until no lumps remain; set aside.
-2. Put 600 ml water in the pot over high heat and bring to a rolling boil,
-   about 4 minutes.
-3. Lower the heat to medium and add the miso mixture and half the butter.
-   Stir for 30 seconds so the miso never boils; a rolling boil makes it
-   taste flat.
-4. Add the tofu cubes and the pepper strips.  Simmer at medium heat for
-   3 minutes, stirring once.
-5. Add the sweetcorn and the noodle cake.  Cook at medium heat for 3
-   minutes, lifting the noodles with chopsticks so they separate.
-6. Beat the egg in a cup.  With the pot still at medium heat, pour the egg
-   in a thin stream while stirring the noodles in one direction for 20
-   seconds; stop the moment the egg turns soft and silky, not set.
-7. Take the pot off the heat.  Stir in the remaining butter and the
-   spring onion whites.  Taste: add a splash of vinegar or a pinch of
-   sugar only if it needs it.
-8. Pour into a bowl.  Scatter the spring onion greens, sesame seeds,
-   nori strips and chilli oil over the top.
+Toppings:
+- 1 scallion, sliced thin
+- 1/2 tsp toasted sesame seeds
+- 1/2 tsp chilli oil (optional)
 
-Variations
-- Spicy peanut bowl: swap the miso for 1 tbsp peanut butter and add
-  1/2 tsp gochugaru with the pepper.
-- Seafood bowl: add 40 g peeled shrimp in step 4 and 1/2 tsp
-  dashi powder to the broth in step 3.
+Cook:
+1. Mix the pork with soy sauce and cornstarch; set aside 5 minutes.
+2. Heat a small pan on medium-high. Add the neutral oil, then the pork in one layer. Cook 2 minutes, flip, cook 1 minute more. Remove.
+3. In the same pan, add garlic and cabbage with the water. Cook on medium 3 minutes, stirring, until the cabbage is just tender.
+4. Add the corn and cook 1 minute.
+5. Pour 400 ml water into a pot. Bring to a boil on high, about 4 minutes.
+6. Add the noodle block and the flavour packet. Boil on medium-high 3 minutes, stirring once.
+7. Lower the heat to medium-low. Add the miso paste and stir it into the broth for 30 seconds; do not boil after adding it.
+8. Add the butter, soy sauce, sesame oil, sugar and white pepper. Stir 30 seconds until the butter melts.
+9. Add the cabbage, corn and pork back to the pot. Warm through 1 minute.
+10. Beat the egg with the water. Lower the heat to low, pour the egg over the noodles and let it sit 45 seconds without stirring. Lift the noodles once to make a nest, then cover 30 seconds more until the egg is just set.
+11. Pour into a bowl. Top with scallion, sesame seeds and chilli oil.
 
-Tips
-- Keep the miso off the boil: whisk it into the broth off the heat and
-  warm it gently, or the flavour goes flat and the soup turns chalky.
-- Cook the egg last and off the boil, so the strands stay silky and the
-  broth stays clear instead of cloudy.
-- Lift the noodles with chopsticks while they cook, so they never sit
-  in the broth and go soft and soggy; serve at once.
+Variations:
+- Spicy miso: add 1/2 tsp gochugaru with the miso and 1/2 tsp extra chilli oil on top.
+- Mushroom upgrade: replace the pork with 80 g sliced shiitake and add 1/2 tsp mushroom powder to the broth.
+
+Tips:
+- Keep the miso off the boil: stir it in after the heat drops so the broth stays clean and savoury.
+- Cook the egg last and off the boil so the white is soft and the yolk stays creamy.
+- Add the vegetables just before serving so the noodles stay springy and the bowl never goes soggy.
 """
 
 
