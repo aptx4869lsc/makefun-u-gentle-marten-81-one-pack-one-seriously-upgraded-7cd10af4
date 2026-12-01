@@ -10,16 +10,10 @@ python3 main.py
 
 This writes the complete recipe to `/output/entry.txt`.
 
-## Check
+## What it does
 
-Run the kit's local checker from the unpacked kit directory:
-
-```sh
-node cli/makefun.mjs check
-```
-
-## Entry
-
-The entry is the text written to `/output/entry.txt`: one complete upgrade
-of a single pack of instant noodles, with exact amounts, timed steps, two
-variations and three tips.
+`main.py` writes one deterministic text file: a complete upgraded recipe for a
+single pack of instant noodles. It contains exact amounts for the broth boost,
+protein, vegetables, egg and toppings, timed cooking steps with heat levels,
+two variations and three tips. No randomness, no clock and no network access
+are used, so the same run always produces the same bytes.
