@@ -11,73 +11,30 @@ OUTPUT = Path("/output/entry.txt")
 
 RECIPE = """One Pack, One Seriously Upgraded Bowl: Brown Butter Miso Egg Bowl
 
-Base: one single pack of instant noodles (about 100 g dry) with its seasoning
-packet.  Everything below is measured for that one pack, nothing else.
+Upgrade one single 100 g pack of instant ramen (chicken or beef flavour). Every amount below is for that one pack and one bowl.
 
-Broth boost
-- 15 g unsalted butter
-- 1 tbsp white miso paste
-- 1 tbsp light soy sauce
-- 1 tsp toasted sesame oil
-- 500 ml water
-- 1/2 tsp sugar
+Broth boost: 15 g white miso paste, 10 g unsalted butter, 1 tsp light soy sauce, 1 tsp toasted sesame oil, 1 tsp honey, 200 ml water plus the 150 ml the flavour packet asks for.
+Protein: 60 g chicken thigh, cut into 1 cm cubes, or 1 firm tofu steak 1 cm thick.
+Vegetables: 60 g cabbage, finely shredded; 30 g carrot, cut into thin coins; 15 g fresh spinach; 1 spring onion, sliced.
+Egg: 1 soft-boiled egg, 6 minutes from boiling.
+Toppings: 1 tsp toasted black sesame seeds; 1 tsp crumbled nori; 1 tsp pickled ginger; 1 extra tsp butter.
 
-Protein
-- 2 eggs
-- 60 g thin pork slices (or 2 tbsp shredded chicken)
+Method:
+1. Heat a dry pan over medium heat. Add the chicken cubes in one layer; cook 4 minutes without moving, then flip and cook 3 minutes more until golden. Season with a pinch of salt. Remove and set aside. Heat: medium, no lid.
+2. In the same pan, melt the 10 g butter over medium-low heat. Add the carrot coins and cabbage; stir 2 minutes until the edges soften but the centres stay crisp. Heat: medium-low.
+3. Add the 200 ml water, the flavour packet and the miso paste. Whisk the miso into the warm broth off the heat so it stays smooth; never boil it. Heat: medium, 3 minutes.
+4. Add the noodles. Heat: medium-high, 3 minutes, stirring once halfway. The noodles should still have a firm bite.
+5. Stir in the light soy sauce, sesame oil and honey. Heat: low, 30 seconds.
+6. Drop the spinach in for the last 30 seconds, just to wilt. Heat: low.
+7. Pour the broth and noodles into the bowl. Nestle the chicken on top. Halve the 6-minute egg and lay it beside the noodles. Scatter the spring onion, sesame seeds, nori and pickled ginger. Finish with the extra teaspoon of butter melting over everything.
 
-Vegetables
-- 100 g fresh spinach (or 60 g frozen)
-- 1/4 medium cabbage, about 40 g, sliced thin
-- 2 stalks green onion, cut in 3 cm lengths
+Variation 1 - Spicy Gochujang Bowl: swap the miso for 12 g gochujang and add 5 g gochugaru; keep the brown butter and the 6-minute egg.
+Variation 2 - Mushroom Umami Bowl: swap the chicken for 80 g sliced shiitake and 30 g enoki; add 1 tsp mushroom powder to the broth.
 
-Egg
-- 2 eggs, one soft-poached, one soft-scrambled
-
-Toppings
-- 1 tbsp toasted sesame seeds
-- 1/2 tsp chilli flakes (or 1/2 tsp gochugaru)
-- 1 tsp sliced pickled ginger
-
-Steps
-1. Brown the butter.  Put the 15 g butter in a small pan over medium heat.
-   Stir 2 minutes until it smells nutty and turns the colour of hazelnuts,
-   then pull the pan off the heat.
-2. Start the broth.  Add the 500 ml water to the pan with the brown butter,
-   scrape the pan, and bring to a boil over high heat, about 3 minutes.
-3. Season.  Lower the heat to medium.  Whisk the miso, soy sauce, sesame oil
-   and sugar into the broth off the boil so the miso stays smooth, about
-   30 seconds.  Taste: it should taste savoury and round, not salty.
-4. Cook the cabbage.  Drop the 40 g cabbage into the broth and cook 2 minutes
-   at a bare simmer.
-5. Cook the noodles.  Add the noodles and the seasoning packet, stir once,
-   and cook 3 minutes at a low simmer, stirring every 30 seconds so the
-   noodles cook evenly.
-6. Add the spinach.  Stir the spinach in for the last 60 seconds; it wilts
-   in the residual heat.
-7. Poach the first egg.  Crack one egg into a small cup.  Swirl the broth
-   gently, slide the egg in, and cook 2 minutes at the barest simmer for a
-   runny yolk.
-8. Scramble the second egg.  Beat the second egg with 1 tsp water.  Heat a
-   small non-stick pan over medium-low with 1 tsp oil, pour the egg in, and
-   pull the pan off the heat after 40 seconds; the egg should still be soft.
-9. Assemble.  Ladle the noodles and broth into a bowl, lay the pork slices
-   on top (pour hot broth over them for 20 seconds if raw), add the
-   scrambled egg, then the poached egg.  Scatter the green onion, sesame
-   seeds, chilli flakes and pickled ginger.
-
-Variation 1: Spicy sesame.  Swap the miso for 1 tbsp gochujang and add
-1 extra tsp sesame oil; keep the brown butter.
-
-Variation 2: Tomato miso.  Add 80 g chopped tomato with the cabbage and
-cook 3 minutes; add 1 extra tsp sugar to balance the acid.
-
-Tips
-1. Keep the heat low once the noodles go in; a hard boil makes them gummy
-   and the broth cloudy.
-2. Add the miso off the boil so it stays smooth and does not clump.
-3. Cook the spinach for the last minute only; longer turns it dark and
-   soggy, and the bowl loses its fresh green bite.
+Tips:
+1. Cook the noodles 30 seconds short of the packet time; they finish in the hot broth and stay springy instead of going soggy.
+2. Whisk the miso into the broth off the heat; boiling miso turns bitter and dulls the savoury depth.
+3. Keep the cabbage and carrot crisp by cooking them 2 minutes only; they carry the freshness that balances the rich broth.
 """
 
 
