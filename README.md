@@ -10,10 +10,12 @@ python3 main.py
 
 This writes the complete recipe to `/output/entry.txt`.
 
-## What it does
+## What the entry contains
 
-`main.py` writes one deterministic text file: a complete upgraded recipe for a
-single pack of instant noodles. It contains exact amounts for the broth boost,
-protein, vegetables, egg and toppings, timed cooking steps with heat levels,
-two variations and three tips. No randomness, no clock and no network access
-are used, so the same run always produces the same bytes.
+- Exact amounts for the broth boost, protein, vegetables, egg and toppings
+- Timed cooking steps with heat levels
+- Two variations
+- Three tips for a rich, balanced bowl that does not go soggy
+
+The recipe upgrades one single pack of instant noodles and is written so a
+beginner can cook it from the text alone.
