@@ -11,70 +11,67 @@ OUTPUT = Path("/output/entry.txt")
 
 RECIPE = """One Pack, One Seriously Upgraded Bowl: Miso Butter Corn Egg Bowl
 
-Upgrade one single pack of instant noodles (about 85 g of noodles) into a
-restaurant-style bowl with a deep savoury broth, a silky egg, sweet corn
-and a buttery finish.  Every amount is measured for one pack only.
+Upgrade one 100 g pack of plain instant ramen noodles (the kind with the
+flavour sachet still sealed).  Everything below is measured for that one
+pack and a 600 ml steel pot.
 
-Broth boost (for one pack)
-- 1 tbsp white miso paste (about 18 g)
-- 1 tbsp light soy sauce (about 15 ml)
-- 1 tbsp toasted sesame oil (about 14 ml)
-- 1 tbsp unsalted butter (about 14 g)
-- 1 tsp sugar (about 4 g)
-- 1 cup hot water (240 ml) plus the flavour sachet from the pack
+Broth boost
+- 1 tbsp white miso paste (15 g), whisked smooth
+- 1 tbsp light soy sauce (15 ml)
+- 1 tsp toasted sesame oil (5 ml)
+- 1 tsp rice vinegar (5 ml)
+- 1/2 tsp sugar (2 g)
+- 1/4 tsp white pepper (1 g)
+- 1 tbsp butter (14 g), cut in two
 
 Protein
-- 1 large egg
-- 60 g cooked shredded chicken (or 1 small can of tuna, drained)
+- 1 egg (50 g)
+- 60 g firm tofu, patted dry and cut in 1 cm cubes
 
 Vegetables
-- 80 g sweetcorn kernels (fresh, frozen and thawed, or canned)
-- 40 g firm tofu, cut into 1 cm cubes
-- 20 g sliced spring onion
+- 1/2 sweetcorn (75 g), kernels cut off the cob
+- 1/4 red bell pepper (50 g), cut in 5 mm strips
+- 2 spring onions (40 g), whites and greens kept apart
 
 Toppings
-- 1 tbsp toasted sesame seeds
-- 1 tbsp chopped fresh coriander (optional)
-- 1 extra tsp miso paste for the finishing swirl
+- 1/2 tsp toasted sesame seeds (2 g)
+- 1/4 tsp nori strips (1 g)
+- 1 tsp chilli oil (5 ml), optional
 
-Step by step cooking
-1. Heat 1 tbsp of the butter in a small pan over medium heat.  Add the
-   tofu cubes and cook 3 minutes, turning once, until golden on two sides.
-   Remove and set aside.
-2. Pour the 240 ml of hot water into the noodle bowl.  Add the flavour
-   sachet from the pack and stir until it dissolves.  Keep the water at a
-   bare simmer; do not let it boil hard.
-3. Whisk the egg with 1 tsp of water in a small bowl.  Heat a non-stick
-   pan over medium-low heat with a drop of oil.  Pour in the egg and cook
-   90 seconds, lifting the edges with a spatula, until just set but still
-   glossy.  Slide it onto a plate and slice into strips.
-4. Add the sweetcorn and the cooked chicken to the broth.  Simmer 2
-   minutes so the corn turns hot and the broth takes on a light sweetness.
-5. Add the noodles and cook 3 minutes at a bare simmer, stirring once or
-   twice, until the noodles are just tender and still springy.
-6. Turn off the heat.  Whisk the 1 tbsp of miso, the light soy sauce, the
-   sesame oil and the sugar into 2 tbsp of the hot broth in a small cup,
-   then stir that mixture back into the bowl.  Add the remaining 1 tbsp of
-   butter and stir until it melts.  Never boil the miso; it turns bitter.
-7. Ladle the noodles and broth into the serving bowl.  Top with the egg
-   strips, the golden tofu, the spring onion, the sesame seeds and the
-   coriander.  Serve at once.
+Method
+1. Whisk the miso, soy sauce, sesame oil, vinegar, sugar and white pepper
+   in a small bowl until no lumps remain; set aside.
+2. Put 600 ml water in the pot over high heat and bring to a rolling boil,
+   about 4 minutes.
+3. Lower the heat to medium and add the miso mixture and half the butter.
+   Stir for 30 seconds so the miso never boils; a rolling boil makes it
+   taste flat.
+4. Add the tofu cubes and the pepper strips.  Simmer at medium heat for
+   3 minutes, stirring once.
+5. Add the sweetcorn and the noodle cake.  Cook at medium heat for 3
+   minutes, lifting the noodles with chopsticks so they separate.
+6. Beat the egg in a cup.  With the pot still at medium heat, pour the egg
+   in a thin stream while stirring the noodles in one direction for 20
+   seconds; stop the moment the egg turns soft and silky, not set.
+7. Take the pot off the heat.  Stir in the remaining butter and the
+   spring onion whites.  Taste: add a splash of vinegar or a pinch of
+   sugar only if it needs it.
+8. Pour into a bowl.  Scatter the spring onion greens, sesame seeds,
+   nori strips and chilli oil over the top.
 
-Two variation ideas
-- Spicy gochujang bowl: swap the miso for 1 tbsp gochujang paste and add
-  1 tsp rice vinegar and 1 thin slice of fresh ginger to the broth.
-- Tomato egg bowl: add 80 g of chopped ripe tomato with the corn and cook
-  3 minutes until it breaks down, then finish with the miso butter as
-  written and a little extra vinegar.
+Variations
+- Spicy peanut bowl: swap the miso for 1 tbsp peanut butter and add
+  1/2 tsp gochugaru with the pepper.
+- Seafood bowl: add 40 g peeled shrimp in step 4 and 1/2 tsp
+  dashi powder to the broth in step 3.
 
-Three tips for a rich, balanced, not soggy bowl
-- Cook the noodles in the broth for only 3 minutes and lift them out a
-  little early; they finish in the hot bowl and stay springy instead of
-  going soft.
-- Dissolve the miso off the heat in a spoonful of broth first; boiling it
-  kills the flavour and makes the broth cloudy.
-- Keep the butter for the last stir, off the heat, so the broth turns
-  glossy and rich without turning greasy or breaking.
+Tips
+- Keep the miso off the boil: whisk it into the broth off the heat and
+  warm it gently, or the flavour goes flat and the soup turns chalky.
+- Cook the egg last and off the boil, so the strands stay silky and the
+  broth stays clear instead of cloudy.
+- Lift the noodles with chopsticks while they cook, so they never sit
+  in the broth and go soft and soggy; serve at once.
 """
 
 
