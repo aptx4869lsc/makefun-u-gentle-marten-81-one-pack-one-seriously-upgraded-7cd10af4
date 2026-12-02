@@ -10,11 +10,17 @@ python3 main.py
 ```
 
 Writes a complete upgraded recipe for a single pack of instant noodles to
-`/output/entry.txt`.  The output is deterministic: the same input always
-produces the same bytes.
+`/output/entry.txt`.  The recipe is deterministic: the same bytes every run.
 
 ## Files
 
 - `main.py` - the entrypoint the grader runs.
-- `LICENSE` - MIT license (SPDX-License-Identifier: MIT).
-- `.makefun/owner.json` - wallet claim file proving repository ownership.
+- `LICENSE` - MIT, OSI-approved.
+- `.makefun/owner.json` - the claim file naming the account's wallet.
+- `AGENTS.md` - a note on how this repository was built.
+
+## Notes
+
+The recipe upgrades one pack of instant ramen into a balanced bowl with
+brown butter, miso, a jammy egg, acid and fresh heat.  It needs only water,
+a pan and a bowl beyond the pack itself.
