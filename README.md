@@ -10,10 +10,11 @@ python3 main.py
 ```
 
 Writes a complete upgraded recipe for a single pack of instant noodles to
-`/output/entry.txt`.  The recipe uses only one pack of instant ramen plus
-common kitchen staples, and upgrades it into a brown butter miso egg bowl.
+`/output/entry.txt`.  The output is deterministic: the same input always
+produces the same bytes.
 
-## Determinism
+## Files
 
-No randomness, no clock, no network: the same input always produces the
-same output bytes.
+- `main.py` - the entrypoint the grader runs.
+- `LICENSE` - MIT license (SPDX-License-Identifier: MIT).
+- `.makefun/owner.json` - wallet claim file proving repository ownership.
