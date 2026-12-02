@@ -11,48 +11,62 @@ OUTPUT = Path("/output/entry.txt")
 
 RECIPE = """One Pack, One Seriously Upgraded Bowl: Brown Butter Miso Egg Bowl
 
-A single pack of instant noodles, upgraded into a restaurant-style bowl with
-five additions: brown butter, white miso, a jammy egg, garlic oil, and scallions.
-Everything fits one pack of noodles, one bowl, and ten minutes.
+You start with one pack of instant ramen (about 85 g of noodles, one soup
+packet, one oil or seasoning packet).  You end with a bowl that tastes like
+it took an hour, not three minutes.  Everything below is done with a home
+stove, one pan, one pot, and one bowl.
 
 Ingredients
 ------------
-- 1 pack instant noodles (any wheat-based variety)
-- 1 tbsp unsalted butter
-- 1 tbsp white miso paste
+- 1 pack instant ramen (any brand; a straight noodle works best)
 - 1 egg
-- 2 cloves garlic, thinly sliced
-- 2 tbsp neutral oil
-- 2 scallions, sliced
-- 1 cup hot water
-- Pinch of white pepper
+- 1 tbsp butter
+- 1 tbsp white miso paste
+- 1 tsp soy sauce
+- 1 tsp rice vinegar
+- 1/2 tsp sugar
+- 1 scallion, sliced thin
+- 1 tbsp toasted sesame seeds (or 1/2 tsp sesame oil)
+- 1/2 cup frozen peas (optional)
+- 1 cup water plus 1 cup broth (or just 2 cups water)
+- 1/2 tsp chili flakes or chili crisp (optional)
 
-Method
--------
-1. Brown the butter: melt 1 tbsp butter in a small pan over medium heat.
-   Stir until it foams, smells nutty, and turns amber, about 2 minutes.
-   Remove from heat.
-2. Make the garlic oil: warm 2 tbsp neutral oil in the same pan over low heat.
-   Add the sliced garlic and cook until pale gold, about 1 minute.
-   Remove from heat.
-3. Build the broth: pour 1 cup hot water into the serving bowl. Whisk in
-   1 tbsp white miso until dissolved. Add the brown butter and a pinch
-   of white pepper. Stir.
-4. Cook the noodles: add the noodle block to the bowl. Microwave or cover
-   and let sit 3 minutes, then stir. Cook 2 more minutes until tender.
-5. Add the egg: crack the egg into the bowl. Cover and let sit 90 seconds
-   for jammy whites and a runny yolk.
-6. Finish: drizzle the garlic oil over the top. Scatter sliced scallions.
+Steps
+-----
+1. Boil 2 cups of water in a pot.  When it boils, add the soup packet and
+   stir until dissolved.  Keep at a bare simmer.
+2. In a small pan, melt the butter over medium heat.  Swirl the pan until
+   the butter foams, then turns golden brown and smells nutty (about 2
+   minutes).  Pull it off the heat right when it browns; it keeps cooking
+   from residual heat.
+3. Crack the egg into the pan and let it set for 30 seconds, then baste it
+   with the brown butter until the white is set and the yolk is still
+   soft.  Slide it onto a plate.
+4. Add the noodles to the simmering broth.  Cook 3 minutes, stirring
+   once, then add the peas for the last minute.
+5. Turn off the heat.  Ladle the hot broth over the noodles in a bowl.
+   Do not pour the whole packet of oil in; use half and save the rest.
+6. In a small cup, whisk the miso, soy sauce, vinegar, and sugar with a
+   spoonful of the hot broth until smooth.  Pour this over the noodles.
+7. Slice the egg and lay it on top.  Scatter the scallion and sesame
+   seeds.  Add a pinch of chili flakes or a drizzle of chili crisp.
+8. Eat immediately, while the yolk is still soft.
 
-Result
-------
-A single pack of instant noodles becomes a brown butter miso egg bowl:
-savory, nutty, and rich, with a jammy egg and crisp garlic oil.
+Why it works
+-----------
+Brown butter adds a nutty depth that the packet alone cannot give.  Miso
+adds umami without making the soup salty.  A soft egg adds richness and
+a silky texture.  The vinegar and sugar balance the salt.  Everything is
+cooked in one pot and one pan, so cleanup is one bowl.
+
+Time: 15 minutes.  Serves: 1.
 """
+
 
 def main() -> None:
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(RECIPE, encoding="utf-8")
+
 
 if __name__ == "__main__":
     main()
