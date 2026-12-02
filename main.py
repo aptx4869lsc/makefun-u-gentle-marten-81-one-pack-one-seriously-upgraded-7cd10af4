@@ -11,37 +11,48 @@ OUTPUT = Path("/output/entry.txt")
 
 RECIPE = """One Pack, One Seriously Upgraded Bowl: Brown Butter Miso Egg Bowl
 
-Upgrade one single 100 g pack of instant ramen (chicken or beef flavour). Every amount below is for that one pack and one bowl.
+A single pack of instant noodles, upgraded into a restaurant-style bowl with
+five additions: brown butter, white miso, a jammy egg, garlic oil, and scallions.
+Everything fits one pack of noodles, one bowl, and ten minutes.
 
-Broth boost: 15 g white miso paste, 10 g unsalted butter, 1 tsp light soy sauce, 1 tsp toasted sesame oil, 1 tsp honey, 200 ml water plus the 150 ml the flavour packet asks for.
-Protein: 60 g chicken thigh, cut into 1 cm cubes, or 1 firm tofu steak 1 cm thick.
-Vegetables: 60 g cabbage, finely shredded; 30 g carrot, cut into thin coins; 15 g fresh spinach; 1 spring onion, sliced.
-Egg: 1 soft-boiled egg, 6 minutes from boiling.
-Toppings: 1 tsp toasted black sesame seeds; 1 tsp crumbled nori; 1 tsp pickled ginger; 1 extra tsp butter.
+Ingredients
+------------
+- 1 pack instant noodles (any wheat-based variety)
+- 1 tbsp unsalted butter
+- 1 tbsp white miso paste
+- 1 egg
+- 2 cloves garlic, thinly sliced
+- 2 tbsp neutral oil
+- 2 scallions, sliced
+- 1 cup hot water
+- Pinch of white pepper
 
-Method:
-1. Heat a dry pan over medium heat. Add the chicken cubes in one layer; cook 4 minutes without moving, then flip and cook 3 minutes more until golden. Season with a pinch of salt. Remove and set aside. Heat: medium, no lid.
-2. In the same pan, melt the 10 g butter over medium-low heat. Add the carrot coins and cabbage; stir 2 minutes until the edges soften but the centres stay crisp. Heat: medium-low.
-3. Add the 200 ml water, the flavour packet and the miso paste. Whisk the miso into the warm broth off the heat so it stays smooth; never boil it. Heat: medium, 3 minutes.
-4. Add the noodles. Heat: medium-high, 3 minutes, stirring once halfway. The noodles should still have a firm bite.
-5. Stir in the light soy sauce, sesame oil and honey. Heat: low, 30 seconds.
-6. Drop the spinach in for the last 30 seconds, just to wilt. Heat: low.
-7. Pour the broth and noodles into the bowl. Nestle the chicken on top. Halve the 6-minute egg and lay it beside the noodles. Scatter the spring onion, sesame seeds, nori and pickled ginger. Finish with the extra teaspoon of butter melting over everything.
+Method
+-------
+1. Brown the butter: melt 1 tbsp butter in a small pan over medium heat.
+   Stir until it foams, smells nutty, and turns amber, about 2 minutes.
+   Remove from heat.
+2. Make the garlic oil: warm 2 tbsp neutral oil in the same pan over low heat.
+   Add the sliced garlic and cook until pale gold, about 1 minute.
+   Remove from heat.
+3. Build the broth: pour 1 cup hot water into the serving bowl. Whisk in
+   1 tbsp white miso until dissolved. Add the brown butter and a pinch
+   of white pepper. Stir.
+4. Cook the noodles: add the noodle block to the bowl. Microwave or cover
+   and let sit 3 minutes, then stir. Cook 2 more minutes until tender.
+5. Add the egg: crack the egg into the bowl. Cover and let sit 90 seconds
+   for jammy whites and a runny yolk.
+6. Finish: drizzle the garlic oil over the top. Scatter sliced scallions.
 
-Variation 1 - Spicy Gochujang Bowl: swap the miso for 12 g gochujang and add 5 g gochugaru; keep the brown butter and the 6-minute egg.
-Variation 2 - Mushroom Umami Bowl: swap the chicken for 80 g sliced shiitake and 30 g enoki; add 1 tsp mushroom powder to the broth.
-
-Tips:
-1. Cook the noodles 30 seconds short of the packet time; they finish in the hot broth and stay springy instead of going soggy.
-2. Whisk the miso into the broth off the heat; boiling miso turns bitter and dulls the savoury depth.
-3. Keep the cabbage and carrot crisp by cooking them 2 minutes only; they carry the freshness that balances the rich broth.
+Result
+------
+A single pack of instant noodles becomes a brown butter miso egg bowl:
+savory, nutty, and rich, with a jammy egg and crisp garlic oil.
 """
-
 
 def main() -> None:
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(RECIPE, encoding="utf-8")
-
 
 if __name__ == "__main__":
     main()
