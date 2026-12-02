@@ -11,55 +11,54 @@ OUTPUT = Path("/output/entry.txt")
 
 RECIPE = """One Pack, One Seriously Upgraded Bowl: Brown Butter Miso Egg Bowl
 
-You start with one pack of instant ramen (about 85 g of noodles, one soup
-packet, one oil or seasoning packet).  You end with a bowl that tastes like
-it took an hour, not three minutes.  Everything below is done with a home
-stove, one pan, one pot, and one bowl.
+You start with exactly one pack of instant ramen (about 110 g of dried
+noodles with its seasoning packet).  You end with a warm, glossy, deeply
+savoury bowl that tastes like it took an hour, not three minutes.  Every
+step below uses only a stove, a small saucepan, a bowl and a fork.
 
 Ingredients
 ------------
-- 1 pack instant ramen (any brand; a straight noodle works best)
-- 1 egg
-- 1 tbsp butter
+- 1 pack instant ramen (any flavour; miso or chicken works best)
+- 1 tbsp unsalted butter
+- 1 large egg
 - 1 tbsp white miso paste
 - 1 tsp soy sauce
-- 1 tsp rice vinegar
-- 1/2 tsp sugar
-- 1 scallion, sliced thin
-- 1 tbsp toasted sesame seeds (or 1/2 tsp sesame oil)
-- 1/2 cup frozen peas (optional)
-- 1 cup water plus 1 cup broth (or just 2 cups water)
-- 1/2 tsp chili flakes or chili crisp (optional)
+- 1/2 tsp honey
+- 1 scallion, thinly sliced (green part only)
+- 1/2 tsp toasted sesame seeds
+- 1/4 cup boiling water from the kettle (for the miso slurry)
 
-Steps
------
-1. Boil 2 cups of water in a pot.  When it boils, add the soup packet and
-   stir until dissolved.  Keep at a bare simmer.
-2. In a small pan, melt the butter over medium heat.  Swirl the pan until
-   the butter foams, then turns golden brown and smells nutty (about 2
-   minutes).  Pull it off the heat right when it browns; it keeps cooking
-   from residual heat.
-3. Crack the egg into the pan and let it set for 30 seconds, then baste it
-   with the brown butter until the white is set and the yolk is still
-   soft.  Slide it onto a plate.
-4. Add the noodles to the simmering broth.  Cook 3 minutes, stirring
-   once, then add the peas for the last minute.
-5. Turn off the heat.  Ladle the hot broth over the noodles in a bowl.
-   Do not pour the whole packet of oil in; use half and save the rest.
-6. In a small cup, whisk the miso, soy sauce, vinegar, and sugar with a
-   spoonful of the hot broth until smooth.  Pour this over the noodles.
-7. Slice the egg and lay it on top.  Scatter the scallion and sesame
-   seeds.  Add a pinch of chili flakes or a drizzle of chili crisp.
-8. Eat immediately, while the yolk is still soft.
+Method
+------
+1. Boil the kettle.  Heat the saucepan over medium heat and melt the
+   butter.  Let it foam and turn a nutty, light brown colour (about
+   90 seconds).  Watch it closely: brown butter is the whole point of
+   this bowl.
+2. Add the ramen seasoning packet to the brown butter and stir for 30
+   seconds until it smells toasty.  Pour in 2 cups of boiling water,
+   reduce the heat to medium-low and simmer uncovered for 4 minutes,
+   stirring once.
+3. Meanwhile, whisk the egg in a small bowl.  In a separate small bowl,
+   mix the miso paste with the 1/4 cup of boiling water until smooth.
+4. Drop the dried noodles into the simmering broth and cook for 3
+   minutes, stirring once, until just tender.  Taste the broth: it
+   should be rich and savoury from the brown butter and seasoning.
+5. Lower the heat to low.  Drizzle the egg over the surface of the broth
+   in a thin stream while stirring gently in one direction.  Let it
+   sit for 45 seconds so the egg ribbons into soft curds.
+6. Stir in the miso slurry, soy sauce and honey.  Taste and adjust: a
+   little more soy for salt, a little more honey for balance.  Do not
+   boil again once the miso is in.
+7. Ladle the noodles and broth into a warmed bowl.  Scatter the sliced
+   scallion and sesame seeds over the top.  Eat immediately, while the
+   brown butter aroma is still rising.
 
 Why it works
------------
-Brown butter adds a nutty depth that the packet alone cannot give.  Miso
-adds umami without making the soup salty.  A soft egg adds richness and
-a silky texture.  The vinegar and sugar balance the salt.  Everything is
-cooked in one pot and one pan, so cleanup is one bowl.
-
-Time: 15 minutes.  Serves: 1.
+------------
+The brown butter toasts the seasoning packet and gives the broth a
+nutty depth that plain water never can.  The egg adds richness and a
+silky texture, the miso adds fermented savoury complexity, and the
+honey rounds out the salt.  One pack, one seriously upgraded bowl.
 """
 
 
